@@ -36,4 +36,4 @@ Preferably via the [issue tracker](https://github.com/cheeaun/neat-bookmarks/iss
 Why isn't this built into Google Chrome by default?
 ----------------------------------------------------
 
-I have no idea. That's why I build Neat Bookmarks.
+I have no idea. That's why I built Neat Bookmarks.
