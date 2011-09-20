@@ -1,6 +1,8 @@
 FAQ
 ===
 
+**﻿Notice: Neat Bookmarks has been sold and I'm no longer the owner of the extension.**
+
 Can I resize the width and height of the popup?
 -----------------------------------------------
 
