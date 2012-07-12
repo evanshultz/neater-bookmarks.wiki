@@ -1,41 +1,45 @@
-FAQ
-===
+# Neater Bookmarks
 
-**﻿Notice: Neat Bookmarks has been sold and I'm no longer the owner of the extension.**
+A neat bookmarks tree popup extension for Google Chrome. Licensed under the [MIT License](http://www.opensource.org/licenses/mit-license.php).
 
-Can I resize the width and height of the popup?
------------------------------------------------
+Translation help is welcomed through [WebTranslateIt](https://webtranslateit.com/en/projects/4222-Neater-Bookmarks).
 
-For the width, yes, by dragging on the left (or right for RTL systems) edge of the popup. For the height, no, because it resizes automatically based on the bookmarks displayed. Note that Google Chrome sets a **maximum limit** on the popup width and height, so it may not expand that far for high resolution screens.
+Originally developed by Lim Chee Aun, http://cheeaun.com/.
 
-Why not use a better (more native-looking) toolbar icon?
---------------------------------------------------------
+# FAQ
 
-There is a difference between Chrome's default toolbar icons and extension's toolbar icon. Chrome's icons are basically simple glyphs and shapes to indicate the purpose of the toolbar action. They are simple and dynamic, in a way that can change colors based on the current theme applied. As for extensions, the icon doesn't just indicate purpose but is also a form of *branding* which sets it apart from all the other extensions. Also, extension icons are not dynamic and don't change based on the theme applied. So, if the extension icon contains just one color (black or dark gray, like the default icons), it won't be able to adapt when you choose a theme with totally different colors.
+### Can I resize the width and height of the popup?
 
-However, Neat Bookmarks provides a way to replace the default toolbar icon with a custom one via 'Options' > 'Advanced Options'.
+For the width, yes, by dragging on the left (or right for RTL systems) edge of the popup. For the height, no, because it resizes automatically based on the bookmarks displayed. Note that Google Chrome sets a maximum limit on the popup width and height, so it may not expand that far for high resolution screens.
 
-Sidebar instead of popup please?
---------------------------------
+### Why not use a better (more native-looking) toolbar icon?
 
-Coming soon. Check out [this issue](http://crbug.com/51084).
+There is a difference between Chrome's default toolbar icons and extension's toolbar icon. Chrome's icons are basically simple glyphs and shapes to indicate the purpose of the toolbar action. They are simple and dynamic, in a way that can change colors based on the current theme applied. As for extensions, the icon doesn't just indicate purpose but is also a form of branding which sets it apart from all the other extensions. Also, extension icons are not dynamic and don't change based on the theme applied. So, if the extension icon contains just one color (black or dark gray, like the default icons), it won't be able to adapt when you choose a theme with totally different colors. However, Neater Bookmarks provides a way to replace the default toolbar icon with a custom one in the Options menu.
 
-Is there a keyboard shortcut to open Neat Bookmarks (popup)?
-------------------------------------------------------------
+### Sidebar instead of popup please?
 
-Currently, there's no way for me to implement it. Check out [this issue](http://crbug.com/27702).
+Check out [this issue](http://crbug.com/51084).
 
-Does Neat Bookmarks support [Google Bookmarks](http://www.google.com/bookmarks)?
------------------------------------------------
+### Is there a keyboard shortcut to open Neater Bookmarks (popup)?
 
-No. I have no plans to support it, because it's lacking an **official** public API and Chrome already has its own bookmarks system with Sync. I would recommend using [Yet Another Google Bookmarks Extension](https://chrome.google.com/webstore/detail/jdnejaepfmacfdmhkplckpfdcjgbeode) if you need Google Bookmarks support.
+Currently, there's no way to implement it. Check out [this issue](http://crbug.com/27702).
 
-How do I report bugs or suggest features?
--------------------------------
+### Does Neater Bookmarks support Google Bookmarks?
 
-Preferably via the [issue tracker](https://github.com/cheeaun/neat-bookmarks/issues). [Email](mailto:cheeaun@gmail.com) or [Twitter](http://twitter.com/cheeaun) as well. The 'User Reviews' section is okay too. If you're reporting bugs, **please** include at least the version/build of Chrome used.
+No. There are no plans to support it, because it's lacking an official public API and Chrome already has its own bookmarks system with Sync. There are several existing Chrome extensions that support Google Bookmarks.
 
-Why isn't this built into Google Chrome by default?
-----------------------------------------------------
+### How do I report bugs or suggest features?
 
-I have no idea. That's why I built Neat Bookmarks.
+Preferably via the [issue tracker](https://github.com/evanshultz/neater-bookmarks/issues). [Email](neaterbookmarks@gmail.com) is OK as well. If you're reporting bugs, please include at least the version/build of Chrome and your OS.
+
+### Why isn't this built into Google Chrome by default?
+
+No idea. That's why Neater Bookmarks exists.
+
+# Technical Details
+
+Neater Bookmarks was powered by [MooTools](http://mootools.net/), but is now powered by Neatools, a custom-coded smaller subset of MooTools. [CodeMirror](http://codemirror.net/) is used for the Custom CSS section.
+
+# Additional Credits
+
+Thanks to [Vyacheslav Grischuk](https://plus.google.com/102311113806447158021) for posting the popup scrollbar fix [here](https://chrome.google.com/webstore/detail/pnbmhmngmdppipkoognikjonljicbhnl/reviews).
