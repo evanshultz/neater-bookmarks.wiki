@@ -1,3 +1,5 @@
+If you would like to contribute an icon, please send an email to neaterbookmarks@gmail.com.
+
 Some icons that can be used to replace the default icon:
 
 - [This one](http://tinypic.com/r/4t7x1w/6) is modeled after the old Chrome bookmarks icon
