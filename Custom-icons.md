@@ -1,6 +1,6 @@
 If you would like to contribute an icon, please send an email to neaterbookmarks@gmail.com.
 
-Some icons that can be used to replace the default icon:
+Here are some custom icons that can be chosen using the Neater Bookmarks Options page:
 
 - [[http://tinypic.com/r/x3yb9z/6]] is modeled after the old Chrome bookmarks icon
 - [[http://cl.ly/2rC9]] (Windows) [[http://cl.ly/2r1o]] (Mac) by [cheeaun](https://github.com/cheeaun)
