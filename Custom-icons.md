@@ -6,4 +6,4 @@ Here are some custom icons that can be chosen using the Neater Bookmarks Options
 - [[http://cl.ly/2rC9]] (Windows) [[http://cl.ly/2r1o]] (Mac), by [cheeaun](https://github.com/cheeaun)
 - [[http://cl.ly/2rBw]], by Igor Afanasyev
 - [[http://tinypic.com/r/2uftwk5/6]], by [hithereimdan](https://github.com/hithereimdan)
-- [[http://tinypic.com/r/15i292d/6]], by Олег Уласюк
+- [[http://tinypic.com/r/15i292d/6]], by Oleg Ulasyuk
