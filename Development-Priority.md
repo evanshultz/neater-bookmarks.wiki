@@ -4,13 +4,13 @@ I publish this to gather user feedback so anyone can participate in the developm
 
 PLEASE DO NOT EDIT THE INFORMATION BELOW! You may add additional comments or email neaterbookmarks@gmail.com. Thank you.
 
-* (E) New error reporting service
-* (B) Fix crash when scrolling down search result list
-* (B) Can't open bookmark in new tab with left-click and keep popup open
-* (E) Show full path of bookmark in the bookmark tree tooltip
-* (E) Hide empty "root" folders
-* (E) Update bookmark URL to current tab's URL
-* (E) Ability to change "*" to some other key
+1. (E) New error reporting service
+1. (B) Fix crash when scrolling down search result list
+1. (B) Can't open bookmark in new tab with left-click and keep popup open
+1. (E) Show full path of bookmark in the bookmark tree tooltip
+1. (E) Hide empty "root" folders
+1. (E) Update bookmark URL to current tab's URL
+1. (E) Ability to change "*" to some other key
 
 Legend:
 * (E) = Enhancement
