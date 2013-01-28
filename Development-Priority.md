@@ -2,7 +2,7 @@ This page will list the items I plan to tackle next in the extension. Some items
 
 I publish this to gather user feedback so anyone can participate in the development process by letting me know what they want to see next.
 
-PLEASE DO NOT EDIT THE INFORMATION BELOW! You may add additional comments or email neaterbookmarks@gmail.com. Thank you.
+PLEASE DO NOT EDIT THE INFORMATION BELOW! You may add additional comments below or <a class="b" href="mailto:neaterbookmarks@gmail.com">email me</a>. Thank you.
 
 1. (E) New error reporting service
 1. (B) Fix crash when scrolling down search result list
