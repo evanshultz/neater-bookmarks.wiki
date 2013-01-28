@@ -2,7 +2,7 @@ This page will list the items I plan to tackle next. Some items may be user-faci
 
 I publish this to gather user feedback so anyone can participate in the development process by letting me know what they want to see next.
 
-PLEASE DO NOT EDIT THE INFORMATION BELOW! You may add additional comments on this page or feel free to <a class="b" href="mailto:neaterbookmarks@gmail.com?subject=Development Priority">email me</a>. Thank you.
+PLEASE DO NOT EDIT THE INFORMATION BELOW! You may add additional comments on this page or feel free to <a class="b" href="mailto:neaterbookmarks@gmail.com?subject=Development%20Priority">email me</a>. Thank you.
 
 1. (E) New error reporting service
 1. (B) Fix crash when scrolling down search result list
