@@ -9,8 +9,9 @@ Here are some custom icons that can be chosen using the Neater Bookmarks Options
 - [[http://tinypic.com/r/15i292d/6]], by Oleg Ulasyuk
 
 
-Here is how to replace the folder icon in the extension popup:
+Here is how to replace the folder image in the extension popup:
 - Browse to your Chrome [User Data Directory](http://www.chromium.org/user-experience/user-data-directory)
-- From this directory, go to **Extensions** > **ofgjggbjanlhbgaemjbkiegeebmccifi** > **_&lt;version number&gt;_**
-- Paste the new folder icon as **folder.png**.
-- Open the extension popup and marvel at the icon change (you don't have to close Chrome).
+- From this directory, go to **Extensions** > **&lt;extension ID, currently ofgjggbjanlhbgaemjbkiegeebmccifi&gt;** > **_&lt;version number&gt;_**
+- Paste the new folder icon as **folder.png** (delete or rename the existing file).
+- Open the Neater Bookmarks popup and marvel at the icon change (you don't have to close Chrome).
+- When the extension is updated, the folders will go back to the default image.
