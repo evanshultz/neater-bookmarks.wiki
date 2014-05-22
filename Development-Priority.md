@@ -4,6 +4,8 @@ I publish this to gather user feedback so anyone can participate in the developm
 
 PLEASE DO NOT EDIT THE INFORMATION BELOW! You may add additional comments on this page or feel free to <a class="b" href="mailto:neaterbookmarks@gmail.com?subject=Development%20Priority">email me</a>. Thank you.
 
+1. (B) Fix sometimes-broken search results
+1. (E) Sync extension options
 1. (E) New error reporting service
 1. (B) Fix crash when scrolling down search result list
 1. (B) Can't open bookmark in new tab with left-click and keep popup open
