@@ -1,7 +1,7 @@
-## Chrome version
+### Chrome version
 What version of Chrome are you using? Please go to [http://whatversion.net/chrome/](http://whatversion.net/chrome/) and either tell me the version number at the top of the screen or follow one of the two methods shown on that webpage.
 
-## Disable extensions, new profile, reinstall Chrome
+### Disable extensions, new profile, reinstall Chrome
 Please try the following, in order, and report if any of them help:
 1. Uninstall or disable all extensions except for Neater Bookmarks (right-click on the Neater Bookmarks icon and select **Manage**). Restart Chrome. Do you still see the issue?
 1. Create a new Chrome profile using [these instructions](http://support.google.com/chrome/bin/answer.py?hl=en&answer=142059). If it doesn't help you can delete the new **Default** folder and rename **Backup Default** to **Default** to restore your original profile.
