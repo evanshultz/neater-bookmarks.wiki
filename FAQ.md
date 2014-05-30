@@ -1,0 +1,1 @@
+每次打开chrome总是提示neat bookmark需要新的权限
