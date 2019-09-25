@@ -92,8 +92,22 @@ body {
   padding: 5px;
   color: #eee;
 }
+#search input::placeholder {
+  color: #aaa;
+}
 #results ul li a, #tree ul li a, #tree ul li span {
   text-shadow: none;
   color: white;
+}
+#tree ul a img:not([src="folder.png"]) {
+  background: #999;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  transition: background ease-in-out 100ms;
+}
+#tree ul a:hover > img:not([src="folder.png"]),
+#tree ul a:focus > img:not([src="folder.png"])
+{
+  background: #fff;
 }
 ```
