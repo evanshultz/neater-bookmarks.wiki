@@ -73,3 +73,21 @@ Larger font size (by [cheeaun](https://gist.github.com/cheeaun)):
 
     body, #search input, #edit-dialog input {font-size: 14px;}
     .dialog-text {font-size: 15px;}
+
+Dark theme (by [skoshy](https://github.com/skoshy)):
+
+```css
+body {
+  background: #333;
+}
+#search input {
+  background: #555;
+  border: 0;
+  padding: 5px;
+  color: #eee;
+}
+#results ul li a, #tree ul li a, #tree ul li span {
+  text-shadow: none;
+  color: white;
+}
+```
